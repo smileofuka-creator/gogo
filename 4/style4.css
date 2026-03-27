@@ -1,0 +1,19 @@
+.box1 {
+  height: 50px;
+  width: 1000px;
+  border: 1px solid black;
+  background-color: white;
+  padding: 5px;
+}
+.box2 {
+  height: 40px;
+  width: 800px;
+  background-color: black;
+}
+.Apple {
+  width: 1000px;
+  height: 30px;
+  display: flex;
+  gap: 20px;
+  color: white;
+}

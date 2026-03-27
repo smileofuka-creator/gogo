@@ -1,0 +1,26 @@
+.box {
+  width: 2000px;
+  height: 500px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-direction: row-reverse;
+}
+.u1 {
+  width: 200px;
+  height: 200px;
+  background-color: blue;
+}
+.u2 {
+  width: 200px;
+  height: 200px;
+  background-color: yellow;
+}
+.u3 {
+  width: 200px;
+  height: 200px;
+  background-color: red;
+}

@@ -1,0 +1,42 @@
+.box1 {
+  width: 700px;
+  height: 600px;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+}
+.word1 {
+  color: white;
+  font-size: 50px;
+}
+.word2 {
+  color: white;
+  justify-content: center;
+  align-self: center;
+  font-size: 25px;
+}
+.word3 {
+  color: gray;
+  font-size: 20px;
+}
+.word4 {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.sub1 {
+  background-color: #3422a5a3;
+  border: 1px blue;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+.sub2 {
+  border-radius: 25px;
+  padding: 10px 20px;
+  border: 1px solid #3422a5a3;
+  color: rgb(31, 31, 123);
+}

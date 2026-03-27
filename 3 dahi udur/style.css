@@ -1,0 +1,16 @@
+
+.title{
+    color: white;
+    background-color: orange;
+    width: 60px;
+    height: 20px;
+}
+.container{
+    background-color: grey;
+    width: 500px;
+    height: 400px;
+}
+p{
+    color: rgba(128, 128, 128, 0.249);
+}
+
